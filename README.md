@@ -80,7 +80,10 @@ Both models were trained and evaluated to compare **accuracy, generalization, an
 | **VGG16** | Simple classification pipeline, high training accuracy | Overfits easily, weak validation accuracy | **Binary classification** |
 
 ---
+## Dataset
+Brain Tumor MRI Dataset : https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset 
 
+---
 ### **👨‍💻 Author**
 
 Developed by MegaZroN (Gaus Mohiuddin Sayyad)
