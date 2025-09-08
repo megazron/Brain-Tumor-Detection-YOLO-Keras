@@ -10,6 +10,10 @@ This project explores **two separate deep learning approaches** for Brain Tumor 
 Both models were trained and evaluated to compare **accuracy, generalization, and suitability for medical imaging applications**.  
 
 ---
+### GUI
+(GUI_Brain_Tumor.jpg)
+
+
 
 ## 📂 Repository Structure  
 
