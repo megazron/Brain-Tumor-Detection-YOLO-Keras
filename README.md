@@ -81,15 +81,6 @@ Both models were trained and evaluated to compare **accuracy, generalization, an
 
 ---
 
-## 🔮 Future Work  
-
-- Improve VGG16 with **data augmentation & dropout**.  
-- Deploy YOLO model on **Raspberry Pi (edge inference)**.  
-- Add **explainability tools (Grad-CAM, heatmaps)**.  
-- Expand dataset for better generalization.  
-
----
-
 ### **👨‍💻 Author**
 
 Developed by MegaZroN (Gaus Mohiuddin Sayyad)
