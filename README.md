@@ -11,7 +11,7 @@ Both models were trained and evaluated to compare **accuracy, generalization, an
 
 ---
 ### GUI
-(GUI_Brain_Tumor.jpg)
+![GUI](GUI_Brain_Tumor.jpg)
 
 
 
